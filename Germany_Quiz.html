@@ -376,10 +376,8 @@
 
             if (selected.value === "Berlin") {
                 document.getElementById("result10").innerHTML = "Falsch! Die richtige Antwort ist: Bayern.";
-            } else if (selected.value === "Bayern") {
-                document.getElementById("result10").innerHTML = "Richtig! Das Oktoberfest findet in Bayern statt.";
                 score++;
-                updateScore(); 
+                updateScore();
             } else {
                 document.getElementById("result10").innerHTML = "Falsch! Die richtige Antwort ist: Bayern.";
             }
